@@ -1,0 +1,5 @@
+{
+  "name": "Canva Clone",
+  "description": "A simplified, web-based design tool inspired by Canva, allowing users to create graphics by adding and manipulating text, shapes, and images on a canvas.",
+  "requestFramePermissions": []
+}
